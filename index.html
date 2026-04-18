@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dipanshu - portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: rgb(0, 0, 33);
+            color: white;
+        }
+        nav {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            padding: 20px;
+            height: 70px;
+            background-color: rgb(118, 14, 124);
+        }
+         nav ul{
+            display: flex;
+            justify-content:center;
+        }
+        nav ul li{
+            list-style: none;
+            margin: 0px 20px;
+        }
+        .left{
+            font-size: 20px;
+            font-weight: bold;
+            color: turquoise;
+        }
+        .right{
+            display: flex;
+            justify-content: center;
+            color: violet;
+        }
+         nav ul li a{
+            text-decoration: none;
+            color: white;
+            font-size: 18px;
+        }
+         nav ul li a:hover{
+            color: rgb(255, 0, 0);
+        }
+        main hr{
+            border: 0 ;
+            background-color: #9c97f1;
+            height: 1.2px;
+            margin: 40px 84px;
+            margin: 50px 0px;
+        }
+        .firstsection{
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            margin: 80px 0;
+        }
+        .firstsection>div{
+            width: 40%;
+        }
+         .leftsection > div{
+            width: 30%;
+            height: 100px;
+            font-size: 30px;
+        }
+         .rightsection{
+        }
+        .purple{
+            color: rgb(170, 107, 228);
+        }
+        .text-grey{
+            color: grey;
+            font-size: 18px;
+        }
+        #element{
+            color: rgb(170, 107, 228);
+        }
+        .secondsection{
+            max-width: 80vw;
+            margin: 0 auto;
+            height: 80vh;
+        }
+         .secondsection h1{
+            font-size: 1.5rem;
+        }
+        .secondsection .box{
+                background: white;
+                width: 80vw;
+                height: 2px;
+                margin: 56px 0;
+                display: flex;
+              }
+   
+        .secondsection .vertical{
+                    background: rgb(188, 43, 43);
+                    width: 1px;
+                    height: 93px;
+                    margin: 0px 100px;
+                }
+                .vertical-title{
+                    color: white;
+                    font-size: 18px;
+                    margin-top: 10px;
+                }
+                 .image-top{
+                    margin-top: 23px;
+                }
+                footer{
+                    background-color: #19192b;
+                    height: 233px;
+                    margin-top: 80px;
+                }
+                .footer{
+                    display: flex;
+                    padding: 233px  122px;
+                }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="left">Dipanshu - portfolio</div>
+            <div class="right">
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Projects</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="firstsection">
+            <div class="leftsection">
+              Hi, My name is<span class="purple"> Dipanshu Bais </span>
+                <span id="element"></span>
+            </div>
+            <div class="rightsection">
+                <img src="bg.png" alt="a person working on laptop" width="400px" height="400px">
+            </div>
+        
+        </section>
+        <hr>
+        <section class="secondsection">
+            <span class="text-grey"> What I have done so far </span>
+            <h1>Work Experience</h1>
+
+            <div class="box">
+                <div class="vertical">
+                    <img class="image-top" src="ai.webp" alt="bright red vertical line" width="200px" height="100px">
+                  <div class="vertical-title">
+                    web developer at <span class="purple">Tech Solutions</span>
+                  </div>
+                </div>
+                <div class="vertical">
+                    <img  class="image-top" src="ac.webp" alt="bright red vertical line" width="200px" height="100px">
+                  <div class="vertical-title">
+                    data scientist intern at <span class="purple">AICTE</span>
+                  </div>
+                </div>
+                <div class="vertical">
+                    <img class="image-top" src="bc.webp" alt="bright red vertical line" width="200px" height="100px">
+                  <div class="vertical-title">
+                    software engineer at <span class="purple">Innovate Corp</span>
+                  </div>
+                </div>
+                <div class="vertical"></div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="flex">
+            <div class="footer-first">
+                <h3>Dipanshu  Data scientist</h3>
+            </div>
+            <div class="footer-second"></div>
+            <div class="footer-third"></div>
+            <div class="footer-fourth"></div>
+        </div>
+    </footer>
+   <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
+      <!-- Setup and start animation! -->
+  <script>
+    var typed = new Typed('#element', {
+      strings: ['Data Scientist', 'web developer', 'programmer'],
+      typeSpeed: 50,
+    });
+  </script>
+</body>
+
+</body>
+
+</html>
